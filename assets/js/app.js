@@ -1,6 +1,6 @@
 // app.js - browse page
-import { loadIndex, loadSearch, cite, esc, nf, topicName, diffHTML, F, saved, starButton, wireStars, storeList, thumbPath, enc, V, itemThumbPath, itemKey, parseKey, keyHref } from "./data.js?v=74b7a27c";
-import { fromURL, toQuery, run, activeCount, buildHay, emptyState, YEAR_MIN, YEAR_MAX } from "./filters.js?v=74b7a27c";
+import { loadIndex, loadSearch, cite, esc, nf, topicName, diffHTML, F, saved, starButton, wireStars, storeList, thumbPath, enc, V, itemThumbPath, itemKey, parseKey, keyHref } from "./data.js?v=c803ef71";
+import { fromURL, toQuery, run, activeCount, buildHay, emptyState, YEAR_MIN, YEAR_MAX } from "./filters.js?v=c803ef71";
 
 const PER = 50;
 const GRADES = [8, 9, 10, 11, 12];
@@ -341,12 +341,14 @@ function closePop() {
   openPop.pop.hidden = true;
   openPop.btn.setAttribute("aria-expanded", "false");
   openPop = null;
+  if (!panelOpen) document.documentElement.classList.remove("noscroll");
 }
 function placePop() {
   if (!openPop) return;
   const { btn, pop } = openPop;
-  if (!matchMedia("(min-width: 700px)").matches) { pop.classList.add("as-sheet"); pop.style.left = pop.style.top = pop.style.maxHeight = ""; return; }
+  if (!matchMedia("(min-width: 700px)").matches) { pop.classList.add("as-sheet"); pop.style.left = pop.style.top = pop.style.maxHeight = ""; document.documentElement.classList.add("noscroll"); return; }
   pop.classList.remove("as-sheet");
+  if (!panelOpen) document.documentElement.classList.remove("noscroll");
   const r = btn.getBoundingClientRect();
   const w = pop.offsetWidth;
   pop.style.left = Math.max(12, Math.min(r.left, innerWidth - w - 12)) + "px";

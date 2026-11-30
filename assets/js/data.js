@@ -1,5 +1,5 @@
 // data.js - loads and decodes the slim index; shared helpers.
-export const V = "74b7a27c";
+export const V = "c803ef71";
 export const CONTACT = "errors@example.co.za";
 
 // flag bits (see build_site.py)

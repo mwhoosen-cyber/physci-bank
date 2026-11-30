@@ -1,6 +1,6 @@
 // question.js - q.html bootstrap (full-page question view, for shared links and search engines)
-import { loadIndex, esc } from "./data.js?v=74b7a27c";
-import { renderQuestion } from "./question-view.js?v=74b7a27c";
+import { loadIndex, esc } from "./data.js?v=c803ef71";
+import { renderQuestion } from "./question-view.js?v=c803ef71";
 
 const root = document.getElementById("qroot");
 const u = new URLSearchParams(location.search);

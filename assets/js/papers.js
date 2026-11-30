@@ -1,5 +1,5 @@
 // papers.js - list of all papers (text only)
-import { loadIndex, sittingName, esc, nf, F } from "./data.js?v=74b7a27c";
+import { loadIndex, sittingName, esc, nf, F } from "./data.js?v=c803ef71";
 
 const root = document.getElementById("root");
 const u = new URLSearchParams(location.search);

@@ -536,8 +536,19 @@ dialog.sheet .content { padding: 16px; overflow: auto; }
   .qp-full { display: none; }
 }
 @media (max-width: 900px) {
-  .tools { -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); padding-right: 32px; }
+  /* filters wrap onto extra rows instead of scrolling sideways */
+  .tools { flex-wrap: wrap; overflow: visible; gap: 6px; padding: 8px 0; }
+  .seg.mini label { min-height: 32px; padding: 0 10px; font-size: 13.5px; }
+  .pill { min-height: 34px; padding: 0 12px; font-size: 13.5px; }
+  .pill .pv { max-width: 120px; }
 }
+@media (max-width: 600px) {
+  .toolbar { position: static; }
+}
+/* bottom sheet on phones: dim the page, keep scrolling inside the sheet */
+.pop.as-sheet { max-height: 82vh !important; max-height: 82dvh !important; box-shadow: 0 0 0 100vmax rgba(15, 26, 69, .45); }
+.pop.as-sheet .pop-body { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; touch-action: pan-y; }
+.pop.as-sheet .pop-foot { padding-bottom: max(10px, env(safe-area-inset-bottom)); }
 
 /* single multiple-choice items */
 .badge.mcq { background: var(--brand); color: #fff; border-color: transparent; }

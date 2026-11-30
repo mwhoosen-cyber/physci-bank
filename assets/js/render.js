@@ -1,5 +1,5 @@
 // render.js - step-by-step explanations (KaTeX loaded on demand)
-import { esc, V } from "./data.js?v=74b7a27c";
+import { esc, V } from "./data.js?v=c803ef71";
 
 let katexP = null;
 export function loadKatex() {

@@ -1,5 +1,5 @@
 // paper.js - every question of one paper, in order
-import { loadIndex, paperName, esc, nf, topicName, F, imgPath, enc, qLabel, V } from "./data.js?v=74b7a27c";
+import { loadIndex, paperName, esc, nf, topicName, F, imgPath, enc, qLabel, V } from "./data.js?v=c803ef71";
 
 const root = document.getElementById("root");
 const id = new URLSearchParams(location.search).get("id") || "";

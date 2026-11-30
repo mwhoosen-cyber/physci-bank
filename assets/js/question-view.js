@@ -1,7 +1,7 @@
 // question-view.js - renders one question (used by q.html and by the browse page panel)
 import { loadIndex, loadTaxonomy, fullTitle, cite, paperName, esc, nf, topicName, diffHTML, F, saved, starButton, wireStars, readList,
-  imgPath, memoPath, memoPagePaths, hiresPath, enc, qTypes, qLabel, CONTACT, V, itemPath, itemKey, keyHref } from "./data.js?v=74b7a27c";
-import { YEAR_MIN, YEAR_MAX } from "./filters.js?v=74b7a27c";
+  imgPath, memoPath, memoPagePaths, hiresPath, enc, qTypes, qLabel, CONTACT, V, itemPath, itemKey, keyHref } from "./data.js?v=c803ef71";
+import { YEAR_MIN, YEAR_MAX } from "./filters.js?v=c803ef71";
 
 export async function renderQuestion(root, ix, id, opts = {}) {
   const $ = (s) => root.querySelector(s);
